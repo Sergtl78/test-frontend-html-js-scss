@@ -1,0 +1,18 @@
+.header {
+  text-align: center;
+  margin-top: 80px;
+  margin-bottom: 85px;
+  @include mobile {
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+  @include tablet {
+    margin-top: 42px;
+    margin-bottom: 42px;
+  }
+  &__sub-title {
+    @include fluid-text(16, 14);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+}
