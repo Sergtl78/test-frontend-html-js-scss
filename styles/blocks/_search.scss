@@ -1,0 +1,28 @@
+.search {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  position: relative;
+  border: var(--border);
+  @include tablet {
+    justify-content: end;
+    margin-left: auto;
+  }
+
+  &__input {
+    height: 44px;
+    width: 100%;
+    min-width: 318px;
+    padding: 16px 8px;
+    border: none;
+    &:focus-visible {
+      outline: none;
+    }
+  }
+  &__img {
+    position: absolute;
+    @include square(14px);
+    top: 14px;
+    right: 14px;
+  }
+}

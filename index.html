@@ -8,11 +8,28 @@
     <title>Test frontend</title>
   </head>
   <body>
-    <main class="conteiner">
+    <main class="container">
       <header class="header">
         <h6 class="header__sub-title">Enjoy your studying!</h6>
         <h1>Our online courses</h1>
       </header>
+      <section class="navbar">
+        <nav id="navigation"></nav>
+        <div class="search">
+          <input
+            type="text"
+            id="search-input"
+            class="search__input"
+            placeholder="Search course..."
+          />
+          <img
+            class="search__img"
+            height="16px"
+            width="16px"
+            src="/assets/icon/search.svg"
+          />
+        </div>
+      </section>
     </main>
   </body>
   <script src="index.js" type="module"></script>

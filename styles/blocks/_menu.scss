@@ -1,0 +1,28 @@
+.menu {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  @include mobile {
+    flex-wrap: wrap;
+  }
+  gap: 10px;
+  cursor: pointer;
+  &__item {
+    padding: 10px 20px;
+    white-space: nowrap;
+    font-size: 16px;
+    @include font-bold;
+    line-height: 160%;
+
+    text-align: center;
+    border-radius: var(--border-radius);
+    &-nim {
+      padding: 4px;
+      font-size: 10px;
+    }
+  }
+  .active {
+    border: var(--border-primary);
+    color: var(--color-primary);
+  }
+}
