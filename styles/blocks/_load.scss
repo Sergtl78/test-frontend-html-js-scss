@@ -1,0 +1,17 @@
+.load {
+  width: 100%;
+  padding-bottom: 80px;
+
+  @include flex-center;
+
+  &__button {
+    display: flex;
+    width: fit-content;
+    gap: 16px;
+    @include reset-button;
+    &-img {
+      width: 24px;
+      height: 24px;
+    }
+  }
+}
