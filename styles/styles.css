@@ -306,12 +306,14 @@ h4,
 }
 @media (max-width: 767px) {
   .navbar {
+    display: flex;
     flex-direction: column;
     gap: 10px;
   }
 }
 @media (max-width: 1023px) {
   .navbar {
+    display: flex;
     flex-direction: column;
     gap: 10px;
   }
@@ -392,14 +394,14 @@ h4,
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
-@media (max-width: 767px) {
-  .cards__list {
-    grid-template-columns: repeat(1, 1fr);
-  }
-}
 @media (max-width: 1023px) {
   .cards__list {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 767px) {
+  .cards__list {
+    grid-template-columns: repeat(1, 1fr);
   }
 }
 

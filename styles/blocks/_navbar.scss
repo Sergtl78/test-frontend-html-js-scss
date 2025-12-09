@@ -2,10 +2,12 @@
   width: 100%;
   @include flex-space-between;
   @include mobile {
+    display: flex;
     flex-direction: column;
     gap: 10px;
   }
   @include tablet {
+    display: flex;
     flex-direction: column;
     gap: 10px;
   }
