@@ -381,11 +381,14 @@ h4,
 }
 
 .cards {
+  display: flex;
+  width: 100%;
   padding-top: 32px;
   padding-bottom: 32px;
 }
 .cards__list {
   display: grid;
+  width: 100%;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
@@ -410,6 +413,7 @@ h4,
 }
 .card__img img {
   width: 100%;
+  height: auto;
   border-radius: var(--border-radius);
 }
 .card__content {
